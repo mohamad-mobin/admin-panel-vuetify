@@ -6,6 +6,7 @@ import vue from '@vitejs/plugin-vue'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/admin-panel-vuetify/',
   plugins: [
     vue(),
     tailwindcss(),
